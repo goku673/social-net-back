@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: social-net-api
+    ports:
+      - "3002:3002"
+    env_file:
+      - .env
+    environment:
+      # Si PORT no está en .env, usará 3001 por defecto desde el código
+      NODE_ENV: production
+    restart: unless-stopped

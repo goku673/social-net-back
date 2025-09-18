@@ -1,0 +1,27 @@
+# Dependencias locales
+node_modules
+
+# Builds locales
+/dist
+/build
+
+# Control de versiones
+.git
+.gitignore
+
+# Configs y artefactos
+Dockerfile
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Entornos
+.env
+.env.*
+
+# SO/IDE
+.DS_Store
+Thumbs.db
+.idea
+.vscode
